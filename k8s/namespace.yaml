@@ -1,0 +1,4 @@
+apiVersion: v1                    # Kubernetes API version to use
+kind: Namespace                   # What type of Kubernetes object to create
+metadata:                         # Information about the object
+  name: task-manager              # The name of our namespace
